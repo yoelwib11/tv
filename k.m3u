@@ -1,4 +1,20 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/dhasap/dhanytv/main/epg.xml"
+#EXTINF:-1 tvg-id="TransTV.uji512" group-title="Indonesia - Uji Kualitas Trans",TransTV kualitas 512
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
+https://dsgtq5sngxkde.cloudfront.net/transtv/512.m3u8
+#EXTINF:-1 tvg-id="TransTV.uji1024" group-title="Indonesia - Uji Kualitas Trans",TransTV kualitas 1024
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
+https://dsgtq5sngxkde.cloudfront.net/transtv/1024.m3u8
+#EXTINF:-1 tvg-id="Trans7.uji512" group-title="Indonesia - Uji Kualitas Trans",Trans7 kualitas 512
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
+https://dsgtq5sngxkde.cloudfront.net/trans7/512.m3u8
+#EXTINF:-1 tvg-id="Trans7.uji1024" group-title="Indonesia - Uji Kualitas Trans",Trans7 kualitas 1024
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
+https://dsgtq5sngxkde.cloudfront.net/trans7/1024.m3u8
 #EXTINF:-1 tvg-id="SCTV.id" tvg-name="SCTV" group-title="Indonesia Channels",SCTV
 #KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.dens.tv/|referrer=https://www.dens.tv/|Origin=https://www.dens.tv|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
 #EXTHTTP:{"Referer":"https://www.dens.tv/","referrer":"https://www.dens.tv/","Origin":"https://www.dens.tv","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36"}
@@ -235,19 +251,3 @@ https://re1.siar.us/madutv/hd720/playlist.m3u8
 #EXTINF:-1 tvg-id="i10052" tvg-name="TATV" tvg-logo="/logo/i10052.png" group-title="Indonesia - Uji IP Indonesia",TATV [uji IP Indonesia]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://v2.siar.us/tatv/live.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="TransTV.id" group-title="Indonesia - Uji IP Indonesia",TransTV [uji kualitas 512]
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
-https://dsgtq5sngxkde.cloudfront.net/transtv/512.m3u8
-#EXTINF:-1 tvg-id="TransTV.id" group-title="Indonesia - Uji IP Indonesia",TransTV [uji kualitas 1024]
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
-https://dsgtq5sngxkde.cloudfront.net/transtv/1024.m3u8
-#EXTINF:-1 tvg-id="Trans7.id" group-title="Indonesia - Uji IP Indonesia",Trans7 [uji kualitas 512]
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
-https://dsgtq5sngxkde.cloudfront.net/trans7/512.m3u8
-#EXTINF:-1 tvg-id="Trans7.id" group-title="Indonesia - Uji IP Indonesia",Trans7 [uji kualitas 1024]
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/"}
-https://dsgtq5sngxkde.cloudfront.net/trans7/1024.m3u8
